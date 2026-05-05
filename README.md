@@ -9,7 +9,7 @@
 
 ### 🙋 About Me
 
-- 🎓 B.Tech CSE @ **Institute of Engineering and Management, Kolkata** (2027)
+- 🎓 B.Tech CSE @ **Institute of Engineering and Management, Kolkata** (Expected:2027)
 - 💻 Passionate about **Data Structures, Algorithms, Development & Competitive Programming**
 - 🚀 Actively looking for **fresher SDE roles**
 - 📫 Reach me at: `alphaakashmandal@gmail.com`
